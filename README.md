@@ -1,2 +1,5 @@
-# codeaibc-rehmankhalilullah1-school-management-software-3
-School-Management-Software by Rehman Khalilullah
+# School-Management-Software
+
+Built by **Rehman Khalilullah** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/rehmankhalilullah1/school-management-software-3/
